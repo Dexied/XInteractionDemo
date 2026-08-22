@@ -1,0 +1,130 @@
+﻿Running AutomationTool...
+Using bundled DotNet SDK version: 10.0 win-x64
+Starting AutomationTool...
+Parsing command line: BuildPlugin -Plugin="B:\Projects\XInteractionDemo\Plugins\XInteraction\XInteraction.uplugin  " -Package=B:\Projects\XInteractionDemo\Builds\XInteraction -Rocket -2019
+Initializing script modules...
+Total script module initialization time: 0.19 s.
+Using B:\VisualStudio\Community\MSBuild\Current\Bin\MSBuild.exe
+Executing commands...
+Copying 130 file(s) using max 64 thread(s)
+Reading plugin from B:\Projects\XInteractionDemo\Builds\XInteraction\HostProject\Plugins\XInteraction\XInteraction.uplugin...
+Building plugin for host platforms: Win64
+Running: B:\UnrealEngine\UE_5.8\Engine\Binaries\ThirdParty\DotNet\10.0\win-x64\dotnet.exe "B:\UnrealEngine\UE_5.8\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" UnrealEditor Win64 Development -Project="B:\Projects\XInteractionDemo\Builds\XInteraction\HostProject\HostProject.uproject" -plugin="B:\Projects\XInteractionDemo\Builds\XInteraction\HostProject\Plugins\XInteraction\XInteraction.uplugin" -noubtmakefiles -manifest="B:\Projects\XInteractionDemo\Builds\XInteraction\HostProject\Saved\Manifest-UnrealEditor-Win64-Development.xml" -nohotreload -log="C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.8\UBA-UnrealEditor-Win64-Development.txt"
+Log file: C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.8\UBA-UnrealEditor-Win64-Development.txt
+HostProject.uproject is has no code, but is being treated as a code-based project for platforms Android, IOS, Linux, Mac, TVOS, Win64 because: GameplayInsights plugin is disabled. Creating temporary .Target.cs files.
+Determining max actions to execute in parallel (8 physical cores, 16 logical cores)
+  Executing up to 8 processes, one per physical core
+UbaServer - Listening on 0.0.0.0:1345
+Creating makefile for UnrealEditor (no existing makefile)
+UHT compiled-in object format Default
+Writing manifest to B:\Projects\XInteractionDemo\Builds\XInteraction\HostProject\Saved\Manifest-UnrealEditor-Win64-Development.xml
+Building UnrealEditor...
+===== Toolchain Information =====
+Using ISPC compiler (B:\UnrealEngine\UE_5.8\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+  Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2)
+Using Visual Studio 14.44.35228 toolchain (B:\VisualStudio\Community\VC\Tools\MSVC\14.44.35207) and Windows 10.0.22621.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+[Adaptive Build] Excluded from XInteraction unity file: XInteraction.cpp, XInteractionComponent.cpp, XInteractionLineComponent.cpp, XInteractionSourceInterface.cpp, XInteractionSphereComponent.cpp, XInteractionTargetInterface.cpp, XInteractionTypes.cpp, XInteractionUserWidget.cpp
+=================================
+Using Unreal Build Accelerator local executor to run 14 action(s)
+  CPU 8 physical cores, 16 logical cores
+  Memory 63.91 GB physical, 14.29 GB/67.91 GB committed
+  UBA Storage capacity 40 GB
+[1/14] Compile Resource [x64] Default.rc2
+[2/14] Compile [x64] SharedPCH.UnrealEd.Cpp20.cpp
+[3/14] Compile [x64] XInteraction.cpp
+[4/14] Compile [x64] XInteractionTargetInterface.cpp
+[5/14] Compile [x64] XInteractionSourceInterface.cpp
+[6/14] Compile [x64] XInteractionTypes.cpp
+[7/14] Compile [x64] XInteractionComponent.cpp
+[8/14] Compile [x64] XInteractionLineComponent.cpp
+[9/14] Compile [x64] XInteractionSphereComponent.cpp
+[10/14] Compile [x64] Module.XInteraction.cpp
+[11/14] Compile [x64] XInteractionUserWidget.cpp
+[12/14] Link [x64] UnrealEditor-XInteraction.lib
+[13/14] Link [x64] UnrealEditor-XInteraction.dll
+[14/14] WriteMetadata UnrealEditor.target [NoUba]
+
+Total time in Unreal Build Accelerator local executor: 38.95 seconds
+Output binary: B:\UnrealEngine\UE_5.8\Engine\Binaries\Win64\UnrealEditor.exe
+
+Result: Succeeded
+Total execution time: 47.06 seconds
+Trace written to file C:\Users\dexie\AppData\Local\UnrealBuildTool\Trace.uba with size 11.7kb
+Took 47,43s to run dotnet.exe, ExitCode=0
+Building plugin for target platforms: Win64
+Running: B:\UnrealEngine\UE_5.8\Engine\Binaries\ThirdParty\DotNet\10.0\win-x64\dotnet.exe "B:\UnrealEngine\UE_5.8\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" UnrealGame Win64 Development -Project="B:\Projects\XInteractionDemo\Builds\XInteraction\HostProject\HostProject.uproject" -plugin="B:\Projects\XInteractionDemo\Builds\XInteraction\HostProject\Plugins\XInteraction\XInteraction.uplugin" -noubtmakefiles -manifest="B:\Projects\XInteractionDemo\Builds\XInteraction\HostProject\Saved\Manifest-UnrealGame-Win64-Development.xml" -nohotreload -log="C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.8\UBA-UnrealGame-Win64-Development.txt"
+Log file: C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.8\UBA-UnrealGame-Win64-Development.txt
+Determining max actions to execute in parallel (8 physical cores, 16 logical cores)
+  Executing up to 8 processes, one per physical core
+UbaServer - Listening on 0.0.0.0:1345
+Creating makefile for UnrealGame (no existing makefile)
+UHT compiled-in object format Default
+Writing manifest to B:\Projects\XInteractionDemo\Builds\XInteraction\HostProject\Saved\Manifest-UnrealGame-Win64-Development.xml
+Building UnrealGame...
+===== Toolchain Information =====
+Using ISPC compiler (B:\UnrealEngine\UE_5.8\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+  Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2)
+Using Visual Studio 14.44.35228 toolchain (B:\VisualStudio\Community\VC\Tools\MSVC\14.44.35207) and Windows 10.0.22621.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+[Adaptive Build] Excluded from XInteraction unity file: XInteraction.cpp, XInteractionComponent.cpp, XInteractionLineComponent.cpp, XInteractionSourceInterface.cpp, XInteractionSphereComponent.cpp, XInteractionTargetInterface.cpp, XInteractionTypes.cpp, XInteractionUserWidget.cpp
+=================================
+Using Unreal Build Accelerator local executor to run 9 action(s)
+  CPU 8 physical cores, 16 logical cores
+  Memory 63.91 GB physical, 13.82 GB/67.91 GB committed
+  UBA Storage capacity 40 GB
+[1/9] Compile [x64] XInteraction.cpp
+[2/9] Compile [x64] XInteractionTargetInterface.cpp
+[3/9] Compile [x64] XInteractionSourceInterface.cpp
+[4/9] Compile [x64] XInteractionTypes.cpp
+[5/9] Compile [x64] Module.XInteraction.cpp
+[6/9] Compile [x64] XInteractionComponent.cpp
+[7/9] Compile [x64] XInteractionUserWidget.cpp
+[8/9] Compile [x64] XInteractionLineComponent.cpp
+[9/9] Compile [x64] XInteractionSphereComponent.cpp
+
+Total time in Unreal Build Accelerator local executor: 11.11 seconds
+Output binary: B:\UnrealEngine\UE_5.8\Engine\Binaries\Win64\UnrealGame.exe
+
+Result: Succeeded
+Total execution time: 14.06 seconds
+Trace written to file C:\Users\dexie\AppData\Local\UnrealBuildTool\Trace.uba with size 7.6kb
+Took 14,26s to run dotnet.exe, ExitCode=0
+Running: B:\UnrealEngine\UE_5.8\Engine\Binaries\ThirdParty\DotNet\10.0\win-x64\dotnet.exe "B:\UnrealEngine\UE_5.8\Engine\Binaries\DotNET\UnrealBuildTool\UnrealBuildTool.dll" UnrealGame Win64 Shipping -Project="B:\Projects\XInteractionDemo\Builds\XInteraction\HostProject\HostProject.uproject" -plugin="B:\Projects\XInteractionDemo\Builds\XInteraction\HostProject\Plugins\XInteraction\XInteraction.uplugin" -noubtmakefiles -manifest="B:\Projects\XInteractionDemo\Builds\XInteraction\HostProject\Saved\Manifest-UnrealGame-Win64-Shipping.xml" -nohotreload -log="C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.8\UBA-UnrealGame-Win64-Shipping.txt"
+Log file: C:\Users\dexie\AppData\Roaming\Unreal Engine\AutomationTool\Logs\B+UnrealEngine+UE_5.8\UBA-UnrealGame-Win64-Shipping.txt
+Determining max actions to execute in parallel (8 physical cores, 16 logical cores)
+  Executing up to 8 processes, one per physical core
+UbaServer - Listening on 0.0.0.0:1345
+Creating makefile for UnrealGame (no existing makefile)
+Writing manifest to B:\Projects\XInteractionDemo\Builds\XInteraction\HostProject\Saved\Manifest-UnrealGame-Win64-Shipping.xml
+Building UnrealGame...
+===== Toolchain Information =====
+Using ISPC compiler (B:\UnrealEngine\UE_5.8\Engine\Source\ThirdParty\Intel\ISPC\bin\Windows\ispc.exe)
+  Intel(r) Implicit SPMD Program Compiler (Intel(r) ISPC), 1.24.0 (build commit  @ 20250404, LLVM 18.1.2)
+Using Visual Studio 14.44.35228 toolchain (B:\VisualStudio\Community\VC\Tools\MSVC\14.44.35207) and Windows 10.0.22621.0 SDK (C:\Program Files (x86)\Windows Kits\10).
+[Adaptive Build] Excluded from XInteraction unity file: XInteraction.cpp, XInteractionComponent.cpp, XInteractionLineComponent.cpp, XInteractionSourceInterface.cpp, XInteractionSphereComponent.cpp, XInteractionTargetInterface.cpp, XInteractionTypes.cpp, XInteractionUserWidget.cpp
+=================================
+Using Unreal Build Accelerator local executor to run 9 action(s)
+  CPU 8 physical cores, 16 logical cores
+  Memory 63.91 GB physical, 13.46 GB/67.91 GB committed
+  UBA Storage capacity 40 GB
+[1/9] Compile [x64] XInteraction.cpp
+[2/9] Compile [x64] XInteractionSourceInterface.cpp
+[3/9] Compile [x64] XInteractionTargetInterface.cpp
+[4/9] Compile [x64] XInteractionTypes.cpp
+[5/9] Compile [x64] XInteractionUserWidget.cpp
+[6/9] Compile [x64] XInteractionComponent.cpp
+[7/9] Compile [x64] Module.XInteraction.cpp
+[8/9] Compile [x64] XInteractionLineComponent.cpp
+[9/9] Compile [x64] XInteractionSphereComponent.cpp
+
+Total time in Unreal Build Accelerator local executor: 9.59 seconds
+Output binary: B:\UnrealEngine\UE_5.8\Engine\Binaries\Win64\UnrealGame-Win64-Shipping.exe
+
+Result: Succeeded
+Total execution time: 11.23 seconds
+Trace written to file C:\Users\dexie\AppData\Local\UnrealBuildTool\Trace.uba with size 7.3kb
+Took 11,40s to run dotnet.exe, ExitCode=0
+Reading filter rules from B:\Projects\XInteractionDemo\Builds\XInteraction\HostProject\Plugins\XInteraction\Config\FilterPlugin.ini
+Loading FilterPluginWin64.ini
+BUILD SUCCESSFUL
+AutomationTool executed for 0h 1m 13s
+AutomationTool exiting with ExitCode=0 (Success)
